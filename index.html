@@ -1,111 +1,393 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="index, follow">
 
-<title>ÉLINA BURALOVA — Research and Projects</title>
-<meta name="description" content="Official website of ÉLINA BURALOVA - curator, arts researcher, and art historian. Biography, projects, and public information.">
+<title>ÉLINA BURALOVA | Art Historian, Curator & Arts Researcher</title>
+
+<meta name="description" content="Official website of ÉLINA BURALOVA, curator and researcher in art history, arts research, curatorial practice, SciArt and neuroaesthetics. Explore her research, projects and academic profiles.">
+
+<meta name="author" content="ÉLINA BURALOVA">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="googlebot" content="index, follow">
+
 <link rel="canonical" href="https://elinaburalova.github.io/">
 
+<meta property="og:type" content="website">
+<meta property="og:title" content="ÉLINA BURALOVA | Research and Projects">
+<meta property="og:description" content="Official professional website of ÉLINA BURALOVA, curator and researcher in art history, SciArt and neuroaesthetics.">
+<meta property="og:url" content="https://elinaburalova.github.io/">
+<meta property="og:site_name" content="ÉLINA BURALOVA">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ÉLINA BURALOVA | Research and Projects">
+<meta name="twitter:description" content="Curatorial practice, art history, arts research, SciArt and neuroaesthetics.">
+
+<!-- Structured data: Person -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://elinaburalova.github.io/#person",
+  "name": "Élina Buralova",
+  "alternateName": [
+    "ELINA BURALOVA",
+    "ÉLINA BURALOVA"
+  ],
+  "url": "https://elinaburalova.github.io/",
+  "jobTitle": [
+    "Curator",
+    "Art Historian",
+    "Arts Researcher"
+  ],
+  "description": "Élina Buralova is a curator whose professional practice and academic interests encompass arts research, art history, curatorial practice, SciArt and neuroaesthetics.",
+  "knowsAbout": [
+    "Art History",
+    "Arts Research",
+    "Curatorial Practice",
+    "Fine Arts",
+    "Decorative Arts",
+    "Neuroaesthetics",
+    "Science Art",
+    "SciArt",
+    "Data Perceptualization",
+    "Visual Culture",
+    "Aesthetic Experience"
+  ],
+  "sameAs": [
+    "https://www.researchgate.net/profile/Elina-Buralova",
+    "https://independent.academia.edu/ELINABURALOVA",
+    "https://scholar.google.com/citations?user=ao9NM1AAAAAJ&hl=en",
+    "https://www.instagram.com/elinaarthistory/",
+    "https://www.youtube.com/@elinaarthistory",
+    "https://www.elinaarthistory.com/"
+  ]
+}
+</script>
+
 <style>
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
 
 body {
-margin: 0;
-background: #101114;
-color: #f5f5f5;
-font-family: Arial, sans-serif;
+    margin: 0;
+    background: #101114;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
 }
 
 header {
-padding: 28px 8%;
-border-bottom: 1px solid #292a30;
-color: #aaa;
-letter-spacing: 3px;
-font-size: 13px;
+    padding: 25px 8%;
+    border-bottom: 1px solid #292a30;
+    color: #aaa;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+nav {
+    padding: 15px 8%;
+    border-bottom: 1px solid #292a30;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: #a78bfa;
 }
 
 main {
-max-width: 900px;
-margin: 130px auto;
-padding: 0 25px;
+    max-width: 900px;
+    margin: 100px auto;
+    padding: 0 25px;
 }
 
 .tag {
-color: #a78bfa;
-letter-spacing: 3px;
-font-size: 12px;
-text-transform: uppercase;
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-size: 12px;
+    text-transform: uppercase;
 }
 
 h1 {
-font-size: clamp(55px, 10vw, 100px);
-margin: 25px 0;
-letter-spacing: -5px;
+    font-size: clamp(45px, 9vw, 90px);
+    line-height: 1.1;
+    margin: 25px 0;
+    letter-spacing: -4px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 17px;
+    color: #ddd;
 }
 
 .intro {
-color: #aaa;
-font-size: 19px;
-line-height: 1.8;
-max-width: 600px;
+    color: #aaa;
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 750px;
 }
 
 section {
-margin-top: 100px;
-padding-top: 35px;
-border-top: 1px solid #292a30;
+    margin-top: 85px;
+    padding-top: 35px;
+    border-top: 1px solid #292a30;
 }
 
-h2 { font-size: 25px; }
+p {
+    color: #aaa;
+}
+
+a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.profile-links {
+    line-height: 2.5;
+}
 
 footer {
-padding: 35px 8%;
-border-top: 1px solid #292a30;
-color: #777;
-font-size: 13px;
+    padding: 35px 8%;
+    border-top: 1px solid #292a30;
+    color: #777;
+    font-size: 12px;
 }
 
-a { color: #a78bfa; }
+@media (max-width: 600px) {
+    main {
+        margin: 65px auto;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
 </style>
+
 </head>
 
 <body>
-<header>ELINA · ÉLINA BURALOVA </header>
+
+<header>
+ELINA · ÉLINA BURALOVA
+</header>
+
+<nav aria-label="Main navigation">
+<a href="#about">ABOUT</a>
+<a href="#research">RESEARCH</a>
+<a href="#profiles">ACADEMIC PROFILES</a>
+<a href="#publications">PUBLICATIONS</a>
+<a href="#conferences">CONFERENCES</a>
+<a href="#contact">CONTACT</a>
+</nav>
 
 <main>
-<div class="tag">arts research · art history · curatorial practice · SciArt · neuroaesthetics</div>
 
-<h1>RESEARCH AND PROJECTS</h1>
+<div class="tag">
+Arts Research · Art History · Curatorial Practice · SciArt · Neuroaesthetics
+</div>
+
+<h1>ÉLINA BURALOVA</h1>
 
 <p class="intro">
-ÉLINA BURALOVA is an art historian, curator, and researcher.
+Curator and researcher working across art history, arts research,
+curatorial practice, SciArt and neuroaesthetics.
 </p>
 
-<section>
+<section id="about">
+
 <h2>About</h2>
+
+<h3>English</h3>
+
 <p class="intro">
-More information about Élina will be published here. 
+ÉLINA BURALOVA is a curator whose professional practice and academic
+interests encompass arts research, art history, curatorial practice,
+SciArt and neuroaesthetics. She integrates these approaches into her
+professional and research projects.
 </p>
+
+<h3>Français</h3>
+
+<p class="intro" lang="fr">
+ÉLINA BURALOVA est curatrice, dont la pratique professionnelle et les
+intérêts académiques couvrent la recherche en arts, l’histoire de l’art,
+la pratique curatoriale, SciArt et la neuroesthétique. Elle mobilise ces
+approches dans le cadre de ses projets professionnels et de recherche.
+</p>
+
 </section>
 
-<section>
-<h2>Projects</h2>
-<p class="intro">
-Projects and professional activities.
+<section id="research">
+
+<h2>Research</h2>
+
+<p>
+ÉLINA BURALOVA's research spans art history, arts research,
+curatorial practice, neuroaesthetics and science art (SciArt).
 </p>
+
+<p>
+Her work explores the multifaceted aspects and histories of art,
+with a particular focus on the fine and decorative arts. She examines
+both historical and emerging artistic practices and creative processes
+across a broad range of media and disciplines; the materiality and
+provenance of objects; the biographies of their makers; and the
+historical, cultural and aesthetic narratives embedded within
+visual representations.
+</p>
+
+<p>
+Her interdisciplinary research interests extend to neuroaesthetics,
+exploring how creative expression, visual perception, aesthetic
+experiences and engagement with the arts across diverse contexts
+and settings influence human cognition, emotional responses, mood
+and overall well-being.
+</p>
+
+<p>
+Élina's research further encompasses SciArt, with a focus on data
+perceptualization, examining the inherent aesthetic order embedded
+within biological, physical and neurological processes. This approach
+captures imperceptible natural signals, organic rhythms and microscopic
+formations, translating them directly into visual and auditory media
+to reveal the intrinsic beauty already present in the natural world.
+</p>
+
 </section>
 
-<section>
+<section id="profiles">
+
+<h2>Academic and Professional Profiles</h2>
+
+<div class="profile-links">
+
+<p>
+<strong>ResearchGate:</strong><br>
+<a href="https://www.researchgate.net/profile/Elina-Buralova"
+target="_blank" rel="noopener noreferrer">
+Élina Buralova – ResearchGate
+</a>
+</p>
+
+<p>
+<strong>Academia.edu:</strong><br>
+<a href="https://independent.academia.edu/ELINABURALOVA"
+target="_blank" rel="noopener noreferrer">
+Élina Buralova – Academia.edu
+</a>
+</p>
+
+<p>
+<strong>Google Scholar:</strong><br>
+<a href="https://scholar.google.com/citations?user=ao9NM1AAAAAJ&hl=en"
+target="_blank" rel="noopener noreferrer">
+Élina Buralova – Google Scholar
+</a>
+</p>
+
+</div>
+
+</section>
+
+<section id="publications">
+
+<h2>Academic Publications</h2>
+
+<p>
+Academic publications and research contributions by ÉLINA BURALOVA.
+</p>
+
+</section>
+
+<section id="conferences">
+
+<h2>Conferences</h2>
+
+<p>
+Conference participation and academic presentations.
+</p>
+
+</section>
+
+<section id="contact">
+
 <h2>Contact</h2>
-<p class="intro">
-Official links and contact information.
+
+<p>
+<strong>Email:</strong><br>
+<a href="mailto:CONTACT@ELINAARTHISTORY.COM">
+CONTACT@ELINAARTHISTORY.COM
+</a>
 </p>
+
+<p>
+<strong>Instagram:</strong><br>
+<a href="https://www.instagram.com/elinaarthistory/"
+target="_blank" rel="noopener noreferrer">
+@ELINAARTHISTORY
+</a>
+</p>
+
+<p>
+<strong>YouTube:</strong><br>
+<a href="https://www.youtube.com/@elinaarthistory"
+target="_blank" rel="noopener noreferrer">
+@ELINAARTHISTORY
+</a>
+</p>
+
+<p>
+<strong>Official website:</strong><br>
+<a href="https://www.elinaarthistory.com/"
+target="_blank" rel="noopener noreferrer">
+www.elinaarthistory.com
+</a>
+</p>
+
 </section>
+
+<p>
+<em>
+This website showcases a selection of some of Élina's projects
+and does not constitute a complete CV or portfolio.
+</em>
+</p>
+
 </main>
 
-<footer>© 2026 ÉLINA BURALOVA · ARTS RESEARCH AND PROJECTS</footer>
+<footer>
+© 2026 ÉLINA BURALOVA · ARTS RESEARCH AND PROJECTS
+</footer>
+
 </body>
 </html>
